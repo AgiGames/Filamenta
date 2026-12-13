@@ -1,7 +1,7 @@
 # Filamenta
 A program that simulates formation of filaments from densities.
 
-![](https://github.com/AgiGames/Filamenta/blob/main/images/nth_iteration.png)
+![](https://raw.githubusercontent.com/AgiGames/Filamenta/main/images/nth_iteration.png)
 
 ### Prerequisites
 - Development Environment
